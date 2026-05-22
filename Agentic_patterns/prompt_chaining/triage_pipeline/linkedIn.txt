@@ -1,0 +1,33 @@
+🚀 Building Resilient Agentic Workflows: Replacing LLM Math Hallucinations with Deterministic Bridges
+
+I just finished building an automated Fintech Loan Risk & KYC Triage Pipeline that processes unorganized financial data and transforms it into structured underwriter assets in seconds.
+
+Many engineering teams struggle with LLM reliability when automating complex, high-stakes tasks like financial underwriting. If you ask a model to extract text, calculate debt ratios, check compliance, and draft a document all at once, accuracy drops and math hallucinations skyrocket.
+
+To solve this, I designed a 4-Stage Sequential Prompt Chaining Pipeline using FastAPI and OpenAI (gpt-4o-mini).
+
+🏗️ The Engineering Architecture:
+
+1. Node 1 (The Data Cleaner): Ingests raw, unformatted text bank statements and enforces structured data extraction via strict JSON schemas.
+
+2. The Deterministic Bridge: Instead of letting the AI guess financial arithmetic, the pipeline drops out of the LLM context into a native Python module to calculate the applicant's Debt-to-Income (DTI) ratio with high-precision Decimal math.
+
+3. Node 2 & 3 (The Auditor & Gatekeeper): Evaluates loan justification alignment, flags transaction anomalies (like AML risks or overdrafts), and checks hard compliance thresholds.
+
+4. Node 4 (The Automated Underwriter): Synthesizes all data streams into a final, structured Credit Memorandum ready for risk teams.
+
+🛡️ Production & Enterprise Ready:
+
+To prep this for production scaling, I focused on deep stability and data guardrails:
+
+- Resilience: Integrated tenacity exponential backoffs to protect against API drops and rate limit thresholds.
+
+- Data Contracts: Strongly typed Pydantic models validate both incoming web data payloads and outbound API responses.
+
+- Containerization: Packaged via Docker using a multi-worker Gunicorn configuration for high-traffic concurrency.
+
+This architecture proves that AI agents don't have to be unpredictable. By breaking down heavy reasoning tasks into isolated, specialized nodes and stepping in with deterministic code for math, we can build bulletproof automation for highly regulated industries.
+
+Check out the architecture blueprint below! 👇
+
+#SoftwareEngineering #GenerativeAI #Fintech #FastAPI #Python #AgenticAI #MachineLearning #LLM

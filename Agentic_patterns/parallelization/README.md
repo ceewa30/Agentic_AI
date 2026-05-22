@@ -21,8 +21,11 @@ different persona prompts and aggregating their responses.
 4. Map-reduce style operations on data.
 
 
-                |------> LLM 1 ---->|
-                |                   |
-User Query ---->|                   |-----> LLM Aggregator ----> Final Output
-                |                   |
-                |------> LLM 2 ---->|
+                                 |------> LLM 1 ---->|
+                                 |                   |
+User Query ----> Coordinator---->|------> LLM 1 ---->|-----> Aggregator ----> Final Output
+                                 |                   |
+                                 |------> LLM 2 ---->|
+
+Coordinator - python code
+Aggregator - Python code used to stiches the output
